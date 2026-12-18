@@ -1,0 +1,10 @@
+{
+  "store_id": "store_42",
+  "page": 1,
+  "next_page": 2,
+  "promotions": [
+    {"id": "P1", "type": "BUNDLE_PRICE", "item": "apple", "qty": 3, "price_cents": 120},
+    {"id": "P2", "type": "PERCENT_OFF", "item": "apple", "pct": 10},
+    {"id": "P3", "type": "BUY_X_GET_Y", "item": "milk", "x": 1, "y": 1}
+  ]
+}

@@ -1,0 +1,5 @@
+banana 6
+eggs 2
+# weekly stuff
+dragonfruit 1
+milk 1

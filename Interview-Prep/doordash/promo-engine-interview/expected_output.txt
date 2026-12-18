@@ -1,0 +1,25 @@
+cart_1.txt
+  apple  x7   -> $2.85   (P1 x2, P2 x1)
+  milk   x3   -> $7.98   (P3 x1)
+  bread  x1   -> $2.75
+  cereal x2   -> $7.50   (P4 x2)
+  Subtotal: $28.22   After items: $21.08   Cart promo: -$3.00 (P5)
+  TOTAL: $18.08   You saved $10.14
+
+cart_2.txt
+  WARNING: unknown item 'dragonfruit' (line 4), skipped
+  banana x6   -> $1.50
+  eggs   x2   -> $9.00
+  milk   x1   -> $3.99
+  TOTAL: $14.49   You saved $0.00
+
+cart_3.txt
+  WARNING: bad quantity 'two' (line 5), skipped
+  WARNING: non-positive quantity for 'eggs' (line 7), skipped
+  WARNING: non-positive quantity for 'bread' (line 8), skipped
+  WARNING: malformed line 9: 'cereal 1 extra', skipped
+  apple  x6   -> $2.40   (P1 x2)
+  milk   x4   -> $7.98   (P3 x2)
+  cereal x4   -> $15.00   (P4 x4)
+  Subtotal: $38.96   After items: $25.38   Cart promo: -$3.00 (P5)
+  TOTAL: $22.38   You saved $16.58

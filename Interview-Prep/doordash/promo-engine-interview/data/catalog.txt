@@ -1,0 +1,6 @@
+apple 0.50
+banana 0.25
+milk 3.99
+eggs 4.50
+bread 2.75
+cereal 5.00

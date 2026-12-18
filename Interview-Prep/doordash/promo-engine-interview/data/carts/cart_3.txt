@@ -1,0 +1,10 @@
+# edge cases
+  Apple   2  
+apple 4
+
+milk two
+milk 4
+eggs 0
+bread -1
+cereal 1 extra
+cereal 4

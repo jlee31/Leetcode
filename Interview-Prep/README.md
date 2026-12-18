@@ -14,6 +14,11 @@ kept in a separate file so you can practice cold and check yourself after.
 | [systems-design/](systems-design/) | High-level design prompts + low-level design (LLD) coding | Language-agnostic / Python |
 | [ml-prep/](ml-prep/) | ML concepts, implement-from-scratch, ML system design | Python |
 
+## DoorDash interview practice
+
+- [Optimize the Loss](doordash/optimize-the-loss.ipynb) — ML practice notebook.
+- [Grocery Promo Engine](doordash/promo-engine-interview/README.md) — Python exercise with starter code, sample data, and a reference solution.
+
 ## How to practice
 
 1. Open a track's `README.md` for the exercise list and recommended order.

@@ -1,0 +1,7 @@
+[
+  {"id": "P1", "type": "BUNDLE_PRICE", "item": "apple", "qty": 3, "price_cents": 120},
+  {"id": "P2", "type": "PERCENT_OFF", "item": "apple", "pct": 10},
+  {"id": "P3", "type": "BUY_X_GET_Y", "item": "milk", "x": 1, "y": 1},
+  {"id": "P4", "type": "PERCENT_OFF", "item": "cereal", "pct": 25},
+  {"id": "P5", "type": "CART_THRESHOLD", "min_spend_cents": 2000, "amount_off_cents": 300}
+]

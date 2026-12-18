@@ -1,0 +1,12 @@
+{
+  "store_id": "store_42",
+  "page": 2,
+  "next_page": null,
+  "promotions": [
+    {"id": "P4", "type": "PERCENT_OFF", "item": "cereal", "pct": 25},
+    {"id": "P5", "type": "CART_THRESHOLD", "min_spend_cents": 2000, "amount_off_cents": 300},
+    {"id": "P6", "type": "FREE_DELIVERY", "min_spend_cents": 3500},
+    {"id": "P7", "type": "PERCENT_OFF", "item": "bread", "pct": 150},
+    {"id": "P8", "type": "BUNDLE_PRICE", "item": "eggs", "qty": 2}
+  ]
+}

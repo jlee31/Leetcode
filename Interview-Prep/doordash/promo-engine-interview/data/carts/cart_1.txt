@@ -1,0 +1,4 @@
+apple 7
+milk 3
+bread 1
+cereal 2
